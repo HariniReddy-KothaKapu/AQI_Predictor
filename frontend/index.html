@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Beijing AQI Predictor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Beijing AQI Predictor</h1>
+    <p>Enter the weather parameters to predict AQI:</p>
+
+    <form id="aqiForm">
+        <div class="form-group">
+            <label for="DEWP">DEWP:</label>
+            <input type="number" step="0.1" name="DEWP" id="DEWP" required>
+        </div>
+        <div class="form-group">
+            <label for="TEMP">TEMP:</label>
+            <input type="number" step="0.1" name="TEMP" id="TEMP" required>
+        </div>
+        <div class="form-group">
+            <label for="PRES">PRES:</label>
+            <input type="number" step="0.1" name="PRES" id="PRES" required>
+        </div>
+        <div class="form-group">
+            <label for="Iws">Iws:</label>
+            <input type="number" step="0.1" name="Iws" id="Iws" required>
+        </div>
+        <div class="form-group">
+            <label for="Is">Is:</label>
+            <input type="number" step="0.1" name="Is" id="Is" required>
+        </div>
+        <div class="form-group">
+            <label for="Ir">Ir:</label>
+            <input type="number" step="0.1" name="Ir" id="Ir" required>
+        </div>
+
+        <button type="submit" class="predict-btn">Predict AQI</button>
+    </form>
+
+    <h2 id="result"></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
